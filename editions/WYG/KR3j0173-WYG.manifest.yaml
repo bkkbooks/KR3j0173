@@ -1,0 +1,68 @@
+canonical_identifier: bkk:krp/KR3j0173/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3j0173/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 清秘藏
+  date: '2015-08-24 23:26:13.511834'
+  source:
+    repository: kanripo
+    path: KR3j0173
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3j0173_000-WYG.yaml, hash: 'sha256:f59ebb7da57e86431183412df8af0bfe357c2900328c65f0ec49ba3e07268fbd'}
+  - {seq: 1, filename: KR3j0173_001-WYG.yaml, hash: 'sha256:72d4f48341059f723bae2940e44ba0a76a1810d3f9607e292672b54cb58ea828'}
+  - {seq: 2, filename: KR3j0173_002-WYG.yaml, hash: 'sha256:6147a777a2eb37be9f851f7a82fa10ac59f8a402de632519796eaf0bdd296042'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3j0173_000-WYG.markers.yaml, hash: 'sha256:0adb414e487f98e2d8f5e56718b55f77798277ba30956fe27e799a738fff9c5f'}
+  - {seq: 1, role: markers, filename: assets/KR3j0173_001-WYG.markers.yaml, hash: 'sha256:c6a734cf3b7742015b15fc0c05c7c8fabae3f418e835d69b83a3e1d8015e997e'}
+  - {seq: 2, role: markers, filename: assets/KR3j0173_002-WYG.markers.yaml, hash: 'sha256:c3a602b316bd5a2f7fa91ca0cb7ae0075ef3f13e382fe933780f8f1a32139041'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3j0173_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 439
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3j0173_WYG_000-3a
+    span:
+    - body
+    - 439
+    - 954
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3j0173_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 9772
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3j0173_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 6686
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:4c0adab113fdb440288cc737bfdcb615d9452c19b19daeab31fe0423c13ca7f5
